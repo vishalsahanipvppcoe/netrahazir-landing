@@ -1,6 +1,17 @@
+# Secrets & environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python virtual environments & cache
 .venv/
 venv/
 __pycache__/
 *.py[cod]
+
+# Backups / archives
+*.zip
+
+# OS files
 .DS_Store
 Thumbs.db
