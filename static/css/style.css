@@ -18,6 +18,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--bg-main);
     color: var(--text-dark);
@@ -56,11 +60,14 @@ h4 {
     display: flex;
     align-items: center;
     gap: 12px;
+    color: #ffffff;
 }
 
 .logo img {
     height: 38px;
-    width: auto;
+    width: 38px;
+    border-radius: 10px;
+    object-fit: cover;
 }
 
 .logo-text {
@@ -177,7 +184,7 @@ h4 {
 }
 
 .link-action {
-    color: var(--text-muted);
+    color: #475569;
     text-decoration: none;
     font-weight: 600;
 }
@@ -185,20 +192,22 @@ h4 {
 /* Floating Cards Simplified */
 .floating-card {
     position: absolute;
-    width: 320px;
+    width: 300px;
     background-color: #ffffff;
-    padding: 14px;
-    border-radius: 36px;
-    border: 1px solid #e5e7eb;
+    padding: 12px;
+    border-radius: 28px;
+    border: 1px solid #d7ddf5;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
     overflow: hidden;
 }
 
 .floating-card img {
     width: 100%;
     height: auto;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
-    border-radius: 24px;
+    object-position: top;
+    border-radius: 18px;
     background-color: #f8faff;
 }
 
@@ -301,8 +310,12 @@ h4 {
 .flow-step {
     display: flex;
     align-items: center;
-    gap: 80px;
-    margin-bottom: 120px;
+    gap: 72px;
+    margin-bottom: 104px;
+}
+
+.flow-step-reverse {
+    flex-direction: row-reverse;
 }
 
 .flow-content {
@@ -332,9 +345,10 @@ h4 {
 
 .flow-image {
     flex: 1.4;
-    border-radius: 40px;
+    border-radius: 28px;
     background-color: white;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #d7ddf5;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
     overflow: hidden;
 }
 
@@ -428,7 +442,7 @@ h4 {
 
 /* Footer Section */
 .purple-section {
-    background-color: var(--primary);
+    background-color: #4F5CF0;
     color: white;
     padding: 100px 80px;
     text-align: center;
@@ -450,13 +464,18 @@ h4 {
 
 .btn-white {
     background-color: white;
-    color: var(--primary);
+    color: #3B49DF;
     padding: 18px 40px;
     border-radius: 100px;
     text-decoration: none;
     font-weight: 800;
     font-size: 1.1rem;
     display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+.btn-white:hover {
+    transform: scale(1.03);
 }
 
 /* Main Footer */
