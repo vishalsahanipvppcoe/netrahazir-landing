@@ -1,5 +1,8 @@
 # NetraHazir — Landing Page
 
+Live site: https://netrahazir-landing.vercel.app  
+Main app: https://netrahazir-attendance.streamlit.app
+
 Marketing and product showcase site for **NetraHazir: Intelligent AI Attendance System**, built with **Flask** and configured for **Vercel** (`vercel.json`).
 
 Built by **Vishal Sahani**.
